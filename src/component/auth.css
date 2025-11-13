@@ -1,0 +1,20 @@
+.auth-bg {
+    background: url('../assets/fonds4.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+  }
+  
+  .auth-box {
+    
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(1px);
+  }
+#btnconnexion{
+    
+ color: white !important;
+ background-color:rgba(44, 9, 9, 0.562) !important ;
+ border: 0 !important;
+}

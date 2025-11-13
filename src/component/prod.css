@@ -1,0 +1,31 @@
+/* Bouton Back to Top */
+#backToTop {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+    text-align: center;
+    line-height: 45px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  #backToTop:hover {
+    background-color: #0056b3; /* un bleu plus foncé au hover */
+  }
+  
+  /* Pour les images dans les cartes produits */
+  .card-img-top {
+    object-fit: cover;
+    height: 200px;
+    transition: opacity 0.3s ease;
+  }
+  
+  .card-img-top:hover {
+    opacity: 0.7;
+  }
+  
+  
+  .bi-star-fill {
+    color: white !important; 
+    margin-right: 2px;
+  }
+  
